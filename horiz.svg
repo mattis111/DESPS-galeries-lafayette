@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 340" width="900" height="340">
+  <defs>
+    <linearGradient id="gold2" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#b8893a"/><stop offset=".5" stop-color="#d9b56a"/><stop offset="1" stop-color="#b8893a"/></linearGradient>
+  </defs>
+  <g fill="none" stroke="url(#gold2)" stroke-linecap="round" transform="translate(40 40) scale(.55)">
+    <path d="M60 300 A180 180 0 0 1 420 300" stroke-width="22"/>
+    <path d="M240 120 V300 M240 120 Q168 178 150 300 M240 120 Q312 178 330 300 M240 120 Q108 168 82 300 M240 120 Q372 168 398 300" stroke-width="9"/>
+    <path d="M28 300 H452" stroke-width="14"/>
+  </g>
+  <circle cx="172" cy="99" r="9" fill="#d9b56a"/>
+  <text x="300" y="190" font-family="Montserrat" font-weight="800" font-size="150" letter-spacing="4" fill="#135c86">DESPS</text>
+  <rect x="304" y="222" width="560" height="5" fill="url(#gold2)"/>
+  <text x="302" y="300" font-family="Lora" font-weight="500" font-size="64" fill="#111111">Galeries Lafayette</text>
+</svg>

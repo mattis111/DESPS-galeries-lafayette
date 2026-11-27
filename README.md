@@ -1,4 +1,4 @@
-# Tickets Propreté — partie GitHub (l'application)
+# DESPS Galeries Lafayette — partie GitHub (l'application)
 
 Ce dossier contient **uniquement l'application**. Les données (comptes, tickets, photos) sont dans Supabase : voir le dossier `2-supabase`.
 
@@ -7,6 +7,8 @@ Ce dossier contient **uniquement l'application**. Les données (comptes, tickets
 | `index.html` | L'application (écrans, tickets, photos, historique, filtres) |
 | `config.js` | L'adresse et la clé de votre projet Supabase |
 | `README.md` | Ce guide |
+| `icon-192.png`, `icon-512.png`, `apple-touch-icon.png`, `favicon-32.png` | Logo DESPS Galeries Lafayette (icône du téléphone et de l'onglet) |
+| `manifest.json` | Nom et icône de l'application installée sur téléphone |
 
 ## 1. Renseigner config.js (avant l'envoi)
 
@@ -32,7 +34,7 @@ Laissé vide, `config.js` fait tourner l'application en **mode démonstration**.
 ## 3. Envoyer les fichiers (Upload files)
 
 1. Dans le dépôt, cliquez **uploading an existing file** (ou **Add file → Upload files**).
-2. Glissez-déposez les 3 fichiers : `index.html`, `config.js`, `README.md`.
+2. Glissez-déposez tous les fichiers du dossier (index.html, config.js, README.md, manifest.json et les 4 images .png).
 3. En bas, cliquez **Commit changes**.
 
 ## 4. Mettre le site en ligne
